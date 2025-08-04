@@ -1,0 +1,24 @@
+{
+  "textos_prueba": [
+    {
+      "pregunta": "¿Qué es un préstamo hipotecario?",
+      "respuesta": "Un préstamo hipotecario es un crédito a largo plazo garantizado con una propiedad inmobiliaria."
+    },
+    {
+      "pregunta": "¿Cómo funciona la inflación?",
+      "respuesta": "La inflación es el aumento generalizado y sostenido de los precios de bienes y servicios."
+    },
+    {
+      "pregunta": "¿Qué es una acción en bolsa?",
+      "respuesta": "Una acción es una participación en la propiedad de una empresa que cotiza en bolsa."
+    },
+    {
+      "pregunta": "¿Para qué sirve un seguro de vida?",
+      "respuesta": "Un seguro de vida protege económicamente a los beneficiarios en caso de fallecimiento del asegurado."
+    },
+    {
+      "pregunta": "¿Qué es el tipo de interés?",
+      "respuesta": "El tipo de interés es el precio del dinero, expresado como porcentaje anual."
+    }
+  ]
+}

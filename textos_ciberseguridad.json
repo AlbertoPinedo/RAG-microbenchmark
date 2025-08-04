@@ -1,0 +1,924 @@
+{
+  "textos_prueba": [
+    {
+      "pregunta": "¿Qué es un ataque de phishing?",
+      "respuesta": "El phishing es un tipo de ciberataque que intenta engañar a los usuarios para que revelen información confidencial como contraseñas o datos bancarios."
+    },
+    {
+      "pregunta": "¿Cómo funciona el malware?",
+      "respuesta": "El malware es software malicioso diseñado para dañar, interrumpir o obtener acceso no autorizado a sistemas informáticos."
+    },
+    {
+      "pregunta": "¿Qué es la autenticación de dos factores?",
+      "respuesta": "La autenticación de dos factores (2FA) es un método de seguridad que requiere dos formas diferentes de verificación para acceder a una cuenta."
+    },
+    {
+      "pregunta": "¿Qué es un firewall?",
+      "respuesta": "Un firewall es un sistema de seguridad que monitorea y controla el tráfico de red entrante y saliente basándose en reglas de seguridad predeterminadas."
+    },
+    {
+      "pregunta": "¿Qué es el ransomware?",
+      "respuesta": "El ransomware es un tipo de malware que cifra los archivos de la víctima y exige un rescate para restaurar el acceso a los datos."
+    },
+    {
+      "pregunta": "¿Qué es la ingeniería social?",
+      "respuesta": "La ingeniería social es la manipulación psicológica de personas para que realicen acciones o divulguen información confidencial."
+    },
+    {
+      "pregunta": "¿Qué es un ataque DDoS?",
+      "respuesta": "Un ataque DDoS (Distributed Denial of Service) es un intento de hacer que un recurso en línea no esté disponible abrumándolo con tráfico de múltiples fuentes."
+    },
+    {
+      "pregunta": "¿Qué es la criptografía?",
+      "respuesta": "La criptografía es la práctica de proteger información mediante la transformación de datos legibles en código cifrado que solo puede ser descifrado con la clave correcta."
+    },
+    {
+      "pregunta": "¿Qué es un certificado SSL?",
+      "respuesta": "Un certificado SSL es un protocolo de seguridad que establece un enlace cifrado entre un servidor web y un navegador para proteger las comunicaciones."
+    },
+    {
+      "pregunta": "¿Qué es el spoofing?",
+      "respuesta": "El spoofing es una técnica de suplantación donde un atacante falsifica datos para hacerse pasar por una entidad confiable."
+    },
+    {
+      "pregunta": "¿Qué es una VPN?",
+      "respuesta": "Una VPN (Virtual Private Network) es una conexión segura y cifrada entre un dispositivo y una red privada a través de Internet."
+    },
+    {
+      "pregunta": "¿Qué es el hashing?",
+      "respuesta": "El hashing es una función que convierte datos de entrada de cualquier tamaño en una cadena de longitud fija que representa de forma única los datos originales."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de fuerza bruta?",
+      "respuesta": "Un ataque de fuerza bruta es un método que intenta descifrar contraseñas o claves probando sistemáticamente todas las combinaciones posibles."
+    },
+    {
+      "pregunta": "¿Qué es la autenticación biométrica?",
+      "respuesta": "La autenticación biométrica utiliza características físicas únicas como huellas dactilares, reconocimiento facial o iris para verificar la identidad."
+    },
+    {
+      "pregunta": "¿Qué es un honeypot?",
+      "respuesta": "Un honeypot es un sistema trampa diseñado para atraer y detectar atacantes, simulando ser un objetivo vulnerable para estudiar sus técnicas."
+    },
+    {
+      "pregunta": "¿Qué es el principio de menor privilegio?",
+      "respuesta": "El principio de menor privilegio establece que los usuarios y procesos deben tener solo los permisos mínimos necesarios para realizar sus funciones."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de man-in-the-middle?",
+      "respuesta": "Un ataque man-in-the-middle ocurre cuando un atacante intercepta secretamente y posiblemente altera las comunicaciones entre dos partes."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad por capas?",
+      "respuesta": "La seguridad por capas es una estrategia que implementa múltiples niveles de controles de seguridad para proteger los sistemas de información."
+    },
+    {
+      "pregunta": "¿Qué es un keylogger?",
+      "respuesta": "Un keylogger es un tipo de software malicioso que registra secretamente las pulsaciones de teclas para robar información como contraseñas."
+    },
+    {
+      "pregunta": "¿Qué es la segmentación de red?",
+      "respuesta": "La segmentación de red es la práctica de dividir una red en subredes más pequeñas para mejorar la seguridad y el rendimiento."
+    },
+    {
+      "pregunta": "¿Qué es un exploit?",
+      "respuesta": "Un exploit es un código o técnica que aprovecha una vulnerabilidad de seguridad para obtener acceso no autorizado a un sistema."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad Zero Trust?",
+      "respuesta": "Zero Trust es un modelo de seguridad que asume que ningún usuario o dispositivo es confiable por defecto, requiriendo verificación continua."
+    },
+    {
+      "pregunta": "¿Qué es un rootkit?",
+      "respuesta": "Un rootkit es un conjunto de software malicioso diseñado para obtener acceso privilegiado a un sistema mientras permanece oculto."
+    },
+    {
+      "pregunta": "¿Qué es la gestión de vulnerabilidades?",
+      "respuesta": "La gestión de vulnerabilidades es el proceso de identificar, evaluar, tratar y reportar las vulnerabilidades de seguridad en sistemas y software."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de inyección SQL?",
+      "respuesta": "Un ataque de inyección SQL inserta código SQL malicioso en consultas de base de datos para obtener acceso no autorizado a información."
+    },
+    {
+      "pregunta": "¿Qué es la ciberhigiene?",
+      "respuesta": "La ciberhigiene se refiere a las prácticas básicas de seguridad digital que los usuarios deben seguir para proteger su información personal."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de cross-site scripting (XSS)?",
+      "respuesta": "XSS es una vulnerabilidad que permite a atacantes inyectar scripts maliciosos en páginas web vistas por otros usuarios."
+    },
+    {
+      "pregunta": "¿Qué es la respuesta a incidentes?",
+      "respuesta": "La respuesta a incidentes es un enfoque organizado para abordar y gestionar las consecuencias de una brecha de seguridad o ciberataque."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de spear phishing?",
+      "respuesta": "El spear phishing es un ataque de phishing dirigido específicamente a individuos u organizaciones específicas con información personalizada."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad en la nube?",
+      "respuesta": "La seguridad en la nube es el conjunto de tecnologías, políticas y controles implementados para proteger datos, aplicaciones e infraestructura en la nube."
+    },
+    {
+      "pregunta": "¿Qué es un backdoor?",
+      "respuesta": "Un backdoor es un método secreto para eludir la autenticación normal y obtener acceso remoto a un sistema informático."
+    },
+    {
+      "pregunta": "¿Qué es la autenticación multifactor?",
+      "respuesta": "La autenticación multifactor requiere múltiples métodos de verificación de identidad para acceder a recursos, aumentando la seguridad."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de watering hole?",
+      "respuesta": "Un ataque watering hole compromete sitios web que frecuentan las víctimas objetivo para infectar sus sistemas con malware."
+    },
+    {
+      "pregunta": "¿Qué es la criptografía de clave pública?",
+      "respuesta": "La criptografía de clave pública usa un par de claves relacionadas matemáticamente: una pública para cifrar y una privada para descifrar."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de clickjacking?",
+      "respuesta": "El clickjacking es una técnica que engaña a los usuarios para que hagan clic en algo diferente de lo que perciben, ejecutando acciones no deseadas."
+    },
+    {
+      "pregunta": "¿Qué es la forense digital?",
+      "respuesta": "La forense digital es la aplicación de técnicas científicas para recuperar y examinar evidencia digital en investigaciones de cibercrímenes."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de pharming?",
+      "respuesta": "El pharming redirige a los usuarios a sitios web falsos sin su conocimiento para robar credenciales e información personal."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad endpoint?",
+      "respuesta": "La seguridad endpoint protege los dispositivos finales como computadoras, móviles y tablets que se conectan a la red corporativa."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de dictionary?",
+      "respuesta": "Un ataque de diccionario utiliza una lista predefinida de contraseñas comunes para intentar descifrar credenciales de acceso."
+    },
+    {
+      "pregunta": "¿Qué es la arquitectura de seguridad?",
+      "respuesta": "La arquitectura de seguridad es el diseño y organización de componentes de seguridad dentro de un sistema para proteger contra amenazas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de credential stuffing?",
+      "respuesta": "El credential stuffing utiliza credenciales robadas para intentar acceder a múltiples cuentas automáticamente."
+    },
+    {
+      "pregunta": "¿Qué es la ciberinteligencia?",
+      "respuesta": "La ciberinteligencia es la recopilación y análisis de información sobre amenazas cibernéticas para tomar decisiones de seguridad informadas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de session hijacking?",
+      "respuesta": "El session hijacking es el robo de una sesión válida de usuario para obtener acceso no autorizado a aplicaciones web."
+    },
+    {
+      "pregunta": "¿Qué es la evaluación de riesgos?",
+      "respuesta": "La evaluación de riesgos identifica, analiza y evalúa las amenazas potenciales y vulnerabilidades que podrían afectar los activos de información."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de typosquatting?",
+      "respuesta": "El typosquatting registra dominios similares a sitios legítimos para engañar a usuarios que cometen errores tipográficos."
+    },
+    {
+      "pregunta": "¿Qué es la gestión de identidades?",
+      "respuesta": "La gestión de identidades controla el acceso de usuarios a recursos organizacionales verificando y autorizando identidades digitales."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de DNS poisoning?",
+      "respuesta": "El DNS poisoning corrompe los datos del servidor DNS para redirigir el tráfico de un sitio legítimo hacia un sitio malicioso."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad DevSecOps?",
+      "respuesta": "DevSecOps integra prácticas de seguridad en todo el ciclo de vida de desarrollo de software, desde el diseño hasta el despliegue."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de buffer overflow?",
+      "respuesta": "Un buffer overflow ocurre cuando un programa escribe más datos en un buffer de los que puede contener, causando corrupción de memoria."
+    },
+    {
+      "pregunta": "¿Qué es la concienciación en seguridad?",
+      "respuesta": "La concienciación en seguridad educa a los usuarios sobre amenazas cibernéticas y mejores prácticas para proteger la información."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de eavesdropping?",
+      "respuesta": "El eavesdropping es la interceptación no autorizada de comunicaciones privadas para obtener información confidencial."
+    },
+    {
+      "pregunta": "¿Qué es el cifrado end-to-end?",
+      "respuesta": "El cifrado end-to-end protege los datos durante todo el trayecto de comunicación, siendo descifrable solo por el remitente y destinatario."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de privilege escalation?",
+      "respuesta": "La escalación de privilegios permite a un atacante obtener mayores permisos de los inicialmente asignados en un sistema."
+    },
+    {
+      "pregunta": "¿Qué es la continuidad del negocio?",
+      "respuesta": "La continuidad del negocio asegura que las operaciones críticas puedan continuar durante y después de un incidente de seguridad."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de social engineering?",
+      "respuesta": "La ingeniería social manipula a las personas para que revelen información confidencial o realicen acciones que comprometan la seguridad."
+    },
+    {
+      "pregunta": "¿Qué es la detección de intrusos?",
+      "respuesta": "Los sistemas de detección de intrusos monitorean redes y sistemas para identificar actividades maliciosas o violaciones de políticas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de race condition?",
+      "respuesta": "Una race condition es una vulnerabilidad que ocurre cuando el comportamiento del software depende del timing relativo de eventos."
+    },
+    {
+      "pregunta": "¿Qué es la governanza de seguridad?",
+      "respuesta": "La gobernanza de seguridad establece el marco directivo para gestionar y supervisar las actividades de seguridad de la información."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de cross-site request forgery (CSRF)?",
+      "respuesta": "CSRF engaña a usuarios para que ejecuten acciones no deseadas en aplicaciones web donde están autenticados."
+    },
+    {
+      "pregunta": "¿Qué es la gestión de parches?",
+      "respuesta": "La gestión de parches es el proceso de distribuir y aplicar actualizaciones de software para corregir vulnerabilidades de seguridad."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de smishing?",
+      "respuesta": "El smishing es phishing realizado a través de mensajes SMS para engañar a las víctimas y robar información personal."
+    },
+    {
+      "pregunta": "¿Qué es el hardening de sistemas?",
+      "respuesta": "El hardening es el proceso de asegurar un sistema reduciendo su superficie de ataque y eliminando vulnerabilidades innecesarias."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de vishing?",
+      "respuesta": "El vishing es phishing realizado por teléfono donde los atacantes se hacen pasar por entidades legítimas para obtener información."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad por diseño?",
+      "respuesta": "La seguridad por diseño incorpora consideraciones de seguridad desde las primeras etapas del desarrollo de sistemas y aplicaciones."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de shoulder surfing?",
+      "respuesta": "El shoulder surfing es la observación directa de información confidencial como contraseñas mientras alguien las introduce."
+    },
+    {
+      "pregunta": "¿Qué es la criptografía simétrica?",
+      "respuesta": "La criptografía simétrica utiliza la misma clave para cifrar y descifrar datos, requiriendo que ambas partes compartan la clave secreta."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de dumpster diving?",
+      "respuesta": "El dumpster diving busca información confidencial en documentos desechados físicamente para usar en ataques posteriores."
+    },
+    {
+      "pregunta": "¿Qué es la tokenización?",
+      "respuesta": "La tokenización reemplaza datos sensibles con tokens únicos que no tienen valor intrínseco pero mantienen el formato original."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de tailgating?",
+      "respuesta": "El tailgating es el acceso no autorizado a áreas seguras siguiendo de cerca a una persona autorizada sin ser detectado."
+    },
+    {
+      "pregunta": "¿Qué es la gestión de configuración?",
+      "respuesta": "La gestión de configuración mantiene la consistencia y seguridad de los sistemas documentando y controlando cambios en la configuración."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de baiting?",
+      "respuesta": "El baiting utiliza objetos atractivos infectados con malware para que las víctimas los conecten voluntariamente a sus sistemas."
+    },
+    {
+      "pregunta": "¿Qué es la autenticación basada en riesgo?",
+      "respuesta": "La autenticación basada en riesgo evalúa múltiples factores contextuales para determinar el nivel de verificación requerido."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de pretexting?",
+      "respuesta": "El pretexting crea escenarios fabricados para establecer confianza y manipular a las víctimas para revelar información."
+    },
+    {
+      "pregunta": "¿Qué es la ciberseguridad industrial?",
+      "respuesta": "La ciberseguridad industrial protege sistemas de control industrial y infraestructura crítica contra amenazas cibernéticas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de quid pro quo?",
+      "respuesta": "El quid pro quo ofrece un servicio o beneficio a cambio de información o acceso, estableciendo un intercambio aparentemente justo."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad de aplicaciones web?",
+      "respuesta": "La seguridad de aplicaciones web protege las aplicaciones contra amenazas que pueden comprometer datos, códigos o accesos."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de DNS tunneling?",
+      "respuesta": "El DNS tunneling abusa del protocolo DNS para evadir controles de seguridad y establecer canales de comunicación ocultos."
+    },
+    {
+      "pregunta": "¿Qué es la gestión de eventos de seguridad?",
+      "respuesta": "La gestión de eventos de seguridad recopila, analiza y responde a eventos de seguridad para detectar y mitigar amenazas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de USB drop?",
+      "respuesta": "El USB drop distribuye dispositivos USB infectados esperando que las víctimas los conecten y ejecuten malware automáticamente."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad móvil?",
+      "respuesta": "La seguridad móvil protege dispositivos móviles, aplicaciones y datos contra amenazas específicas del entorno móvil."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de cache poisoning?",
+      "respuesta": "El cache poisoning introduce datos falsos en el cache para redirigir a los usuarios hacia contenido malicioso."
+    },
+    {
+      "pregunta": "¿Qué es la criptografía cuántica?",
+      "respuesta": "La criptografía cuántica utiliza principios de mecánica cuántica para crear sistemas de comunicación teóricamente inviolables."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de supply chain?",
+      "respuesta": "Los ataques de supply chain comprometen productos de software o hardware durante su desarrollo o distribución."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad perimetral?",
+      "respuesta": "La seguridad perimetral protege los límites de la red organizacional controlando el acceso entre redes internas y externas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de living off the land?",
+      "respuesta": "Los ataques living off the land utilizan herramientas legítimas del sistema para realizar actividades maliciosas evadiendo detección."
+    },
+    {
+      "pregunta": "¿Qué es la micro-segmentación?",
+      "respuesta": "La micro-segmentación divide la red en zonas pequeñas y seguras para limitar el movimiento lateral de atacantes."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de side-channel?",
+      "respuesta": "Los ataques side-channel extraen información analizando emisiones físicas como consumo de energía o radiación electromagnética."
+    },
+    {
+      "pregunta": "¿Qué es la inteligencia artificial en ciberseguridad?",
+      "respuesta": "La IA en ciberseguridad utiliza algoritmos de aprendizaje automático para detectar, predecir y responder a amenazas cibernéticas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de API?",
+      "respuesta": "Los ataques de API explotan vulnerabilidades en interfaces de programación de aplicaciones para acceder a datos o funcionalidades."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad basada en comportamiento?",
+      "respuesta": "La seguridad basada en comportamiento detecta anomalías analizando patrones de comportamiento normal de usuarios y sistemas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de container escape?",
+      "respuesta": "El container escape permite a un atacante salir del contenedor e impactar el sistema host o otros contenedores."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad serverless?",
+      "respuesta": "La seguridad serverless protege funciones y aplicaciones en arquitecturas serverless contra amenazas específicas de la nube."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de model poisoning?",
+      "respuesta": "El model poisoning corrompe modelos de machine learning durante el entrenamiento para producir resultados maliciosos."
+    },
+    {
+      "pregunta": "¿Qué es la ciberseguridad proactiva?",
+      "respuesta": "La ciberseguridad proactiva anticipa y previene amenazas antes de que ocurran en lugar de solo responder a incidentes."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de adversarial AI?",
+      "respuesta": "Los ataques adversarial AI manipulan entradas para engañar a sistemas de inteligencia artificial y producir clasificaciones erróneas."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad quantum-safe?",
+      "respuesta": "La seguridad quantum-safe utiliza algoritmos criptográficos resistentes a ataques de computadoras cuánticas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de memory corruption?",
+      "respuesta": "Los ataques de memory corruption explotan errores de gestión de memoria para ejecutar código arbitrario o causar fallos."
+    },
+    {
+      "pregunta": "¿Qué es la ciberseguridad adaptativa?",
+      "respuesta": "La ciberseguridad adaptativa ajusta dinámicamente las defensas basándose en el análisis continuo del riesgo y contexto."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de time-of-check-time-of-use?",
+      "respuesta": "TOCTOU explota la ventana de tiempo entre verificar y usar un recurso para modificar el estado del sistema."
+    },
+    {
+      "pregunta": "¿Qué es la gestión de superficies de ataque?",
+      "respuesta": "La gestión de superficies de ataque identifica y reduce todos los puntos de entrada posibles que un atacante podría explotar."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de cryptojacking?",
+      "respuesta": "El cryptojacking utiliza recursos computacionales de víctimas sin autorización para minar criptomonedas."
+    },
+    {
+      "pregunta": "¿Qué es la ciberresiliencia?",
+      "respuesta": "La ciberresiliencia es la capacidad de mantener operaciones durante ciberataques y recuperarse rápidamente de incidentes."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de BGP hijacking?",
+      "respuesta": "El BGP hijacking redirige tráfico de Internet modificando rutas del protocolo Border Gateway Protocol."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad de contenedores?",
+      "respuesta": "La seguridad de contenedores protege aplicaciones containerizadas, imágenes y runtime contra amenazas específicas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de formjacking?",
+      "respuesta": "El formjacking inyecta código malicioso en formularios web para robar información de tarjetas de crédito en tiempo real."
+    },
+    {
+      "pregunta": "¿Qué es la ciberdefensa cognitiva?",
+      "respuesta": "La ciberdefensa cognitiva utiliza inteligencia artificial para simular procesos de pensamiento humano en la detección de amenazas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de IoT botnet?",
+      "respuesta": "Los IoT botnets comprometen dispositivos de Internet de las Cosas para crear redes de dispositivos infectados controlados remotamente."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad de infraestructura crítica?",
+      "respuesta": "La seguridad de infraestructura crítica protege sistemas esenciales como energía, agua y transporte contra ciberamenazas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de process hollowing?",
+      "respuesta": "El process hollowing reemplaza el código de un proceso legítimo con código malicioso manteniendo la apariencia normal."
+    },
+    {
+      "pregunta": "¿Qué es la ciberseguridad predictiva?",
+      "respuesta": "La ciberseguridad predictiva utiliza análisis de datos para anticipar y prevenir futuros ciberataques antes de que ocurran."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de fileless malware?",
+      "respuesta": "El fileless malware opera directamente en memoria sin escribir archivos al disco, dificultando su detección."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad de blockchain?",
+      "respuesta": "La seguridad de blockchain protege redes distribuidas, smart contracts y criptomonedas contra vulnerabilidades específicas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de domain fronting?",
+      "respuesta": "El domain fronting oculta el destino real del tráfico utilizando CDNs para evadir censura y detección."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad basada en identidad?",
+      "respuesta": "La seguridad basada en identidad centra las defensas en verificar y proteger identidades digitales como perímetro principal."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de machine learning evasion?",
+      "respuesta": "Los ataques de evasión manipulan entradas para que modelos de ML fallen en detectar amenazas o produzcan falsos negativos."
+    },
+    {
+      "pregunta": "¿Qué es la ciberseguridad cuántica?",
+      "respuesta": "La ciberseguridad cuántica prepara defensas contra amenazas futuras de computación cuántica y utiliza tecnologías cuánticas para seguridad."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de dependency confusion?",
+      "respuesta": "El dependency confusion explota la confusión en gestores de paquetes para instalar paquetes maliciosos en lugar de legítimos."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad de edge computing?",
+      "respuesta": "La seguridad de edge computing protege datos y procesos en dispositivos distribuidos en el borde de la red."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de deepfake?",
+      "respuesta": "Los deepfakes utilizan inteligencia artificial para crear contenido multimedia falso altamente convincente para desinformación."
+    },
+    {
+      "pregunta": "¿Qué es la gestión de riesgo cibernético?",
+      "respuesta": "La gestión de riesgo cibernético identifica, evalúa y mitiga riesgos de seguridad para proteger activos organizacionales."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de prompt injection?",
+      "respuesta": "La prompt injection manipula modelos de lenguaje artificial insertando comandos maliciosos en las entradas de texto."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad de datos en tránsito?",
+      "respuesta": "La seguridad de datos en tránsito protege información mientras se transmite entre ubicaciones utilizando cifrado y protocolos seguros."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de subdomain takeover?",
+      "respuesta": "El subdomain takeover permite a atacantes controlar subdominios apuntando a servicios externos no reclamados."
+    },
+    {
+      "pregunta": "¿Qué es la ciberinteligencia de amenazas?",
+      "respuesta": "La ciberinteligencia de amenazas recopila, analiza y comparte información sobre adversarios y sus tácticas para mejorar defensas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de password spraying?",
+      "respuesta": "El password spraying intenta una contraseña común contra muchas cuentas para evitar bloqueos por intentos fallidos."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad de datos en reposo?",
+      "respuesta": "La seguridad de datos en reposo protege información almacenada utilizando cifrado, controles de acceso y medidas físicas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de golden ticket?",
+      "respuesta": "El golden ticket utiliza credenciales comprometidas de Kerberos para obtener acceso persistente a recursos de dominio."
+    },
+    {
+      "pregunta": "¿Qué es la automatización de seguridad?",
+      "respuesta": "La automatización de seguridad utiliza herramientas y scripts para ejecutar tareas de seguridad repetitivas sin intervención humana."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de silver ticket?",
+      "respuesta": "El silver ticket falsifica tickets de servicio Kerberos para acceder a servicios específicos sin autenticación completa."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad de API REST?",
+      "respuesta": "La seguridad de API REST protege interfaces RESTful mediante autenticación, autorización, validación y cifrado de comunicaciones."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de DLL hijacking?",
+      "respuesta": "El DLL hijacking reemplaza bibliotecas dinámicas legítimas con versiones maliciosas para ejecutar código no autorizado."
+    },
+    {
+      "pregunta": "¿Qué es la orquestación de seguridad?",
+      "respuesta": "La orquestación de seguridad coordina múltiples herramientas y procesos de seguridad para respuestas automatizadas y coherentes."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de pass-the-hash?",
+      "respuesta": "Pass-the-hash utiliza hashes de contraseñas capturados para autenticarse sin conocer la contraseña en texto plano."
+    },
+    {
+      "pregunta": "¿Qué es la ciberseguridad comportamental?",
+      "respuesta": "La ciberseguridad comportamental analiza patrones de comportamiento de usuarios y entidades para detectar actividades anómalas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de pass-the-ticket?",
+      "respuesta": "Pass-the-ticket utiliza tickets de autenticación Kerberos robados para acceder a recursos sin credenciales válidas."
+    },
+    {
+      "pregunta": "¿Qué es la gestión de amenazas persistentes avanzadas?",
+      "respuesta": "La gestión de APT detecta y responde a ataques sofisticados y prolongados dirigidos específicamente a objetivos de alto valor."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de Kerberoasting?",
+      "respuesta": "Kerberoasting extrae y descifra tickets de servicio Kerberos para obtener contraseñas de cuentas de servicio."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad de microservicios?",
+      "respuesta": "La seguridad de microservicios protege arquitecturas distribuidas implementando controles específicos para servicios granulares."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de ASREPRoasting?",
+      "respuesta": "ASREPRoasting ataca cuentas sin preautenticación Kerberos requerida para extraer hashes crackeable offline."
+    },
+    {
+      "pregunta": "¿Qué es la ciberseguridad defensiva?",
+      "respuesta": "La ciberseguridad defensiva se enfoca en proteger sistemas implementando controles preventivos, detectivos y correctivos."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de DCSync?",
+      "respuesta": "DCSync simula un controlador de dominio para replicar información de Active Directory incluyendo hashes de contraseñas."
+    },
+    {
+      "pregunta": "¿Qué es la ciberseguridad ofensiva?",
+      "respuesta": "La ciberseguridad ofensiva utiliza técnicas de atacante para probar y mejorar las defensas mediante pentesting y red teaming."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de zerologon?",
+      "respuesta": "Zerologon explota una vulnerabilidad en el protocolo Netlogon para obtener control administrativo del dominio."
+    },
+    {
+      "pregunta": "¿Qué es la caza de amenazas?",
+      "respuesta": "La caza de amenazas busca proactivamente indicadores de actividad maliciosa en redes usando hipótesis y análisis forense."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de PrintNightmare?",
+      "respuesta": "PrintNightmare explota vulnerabilidades en el spooler de impresión de Windows para escalación de privilegios y ejecución remota."
+    },
+    {
+      "pregunta": "¿Qué es la telemetría de seguridad?",
+      "respuesta": "La telemetría de seguridad recopila datos de eventos y comportamientos del sistema para análisis y detección de amenazas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de eternal blue?",
+      "respuesta": "EternalBlue explota una vulnerabilidad en SMB de Windows utilizada por malware como WannaCry para propagación lateral."
+    },
+    {
+      "pregunta": "¿Qué es la analítica de seguridad?",
+      "respuesta": "La analítica de seguridad utiliza algoritmos estadísticos y machine learning para identificar patrones de amenaza en datos."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de log4shell?",
+      "respuesta": "Log4Shell explota una vulnerabilidad en la biblioteca Log4j para ejecutar código remoto a través de entradas maliciosas."
+    },
+    {
+      "pregunta": "¿Qué es la postura de seguridad?",
+      "respuesta": "La postura de seguridad es el estado general de preparación defensiva de una organización contra ciberamenazas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de confluence?",
+      "respuesta": "Los ataques a Confluence explotan vulnerabilidades en esta plataforma de colaboración para obtener acceso no autorizado."
+    },
+    {
+      "pregunta": "¿Qué es la madurez de ciberseguridad?",
+      "respuesta": "La madurez de ciberseguridad mide el nivel de desarrollo de las capacidades de seguridad de una organización."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de exchange ProxyShell?",
+      "respuesta": "ProxyShell encadena vulnerabilidades en Microsoft Exchange para obtener acceso remoto completo al servidor."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad de la información?",
+      "respuesta": "La seguridad de la información protege la confidencialidad, integridad y disponibilidad de datos contra amenazas internas y externas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de hafnium?",
+      "respuesta": "Hafnium es un grupo de amenaza persistente avanzada que ataca servidores Exchange usando vulnerabilidades de día cero."
+    },
+    {
+      "pregunta": "¿Qué es el modelo CIA en seguridad?",
+      "respuesta": "El modelo CIA define tres pilares fundamentales: Confidencialidad, Integridad y Disponibilidad de la información."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de solarwinds?",
+      "respuesta": "El ataque SolarWinds comprometió la supply chain del software Orion para infiltrarse en miles de organizaciones."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad basada en riesgo?",
+      "respuesta": "La seguridad basada en riesgo prioriza inversiones y controles según la evaluación cuantitativa del riesgo organizacional."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de codecov?",
+      "respuesta": "El ataque Codecov comprometió la herramienta de cobertura de código para robar secretos de repositorios de clientes."
+    },
+    {
+      "pregunta": "¿Qué es la gestión de crisis cibernética?",
+      "respuesta": "La gestión de crisis cibernética coordina la respuesta organizacional durante incidentes de seguridad críticos."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de kaseya?",
+      "respuesta": "El ataque Kaseya comprometió el proveedor de servicios gestionados para distribuir ransomware a múltiples clientes."
+    },
+    {
+      "pregunta": "¿Qué es la securización continua?",
+      "respuesta": "La securización continua integra evaluaciones y mejoras de seguridad en todos los procesos organizacionales."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de microsoft exchange?",
+      "respuesta": "Los ataques a Microsoft Exchange explotan vulnerabilidades del servidor de correo para obtener acceso y persistencia."
+    },
+    {
+      "pregunta": "¿Qué es la ciberdefensa adaptativa?",
+      "respuesta": "La ciberdefensa adaptativa ajusta automáticamente las estrategias defensivas basándose en la evolución del panorama de amenazas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de citrix?",
+      "respuesta": "Los ataques Citrix explotan vulnerabilidades en soluciones de virtualización y acceso remoto para infiltración."
+    },
+    {
+      "pregunta": "¿Qué es la recuperación ante desastres cibernéticos?",
+      "respuesta": "La recuperación ante desastres cibernéticos restaura operaciones normales después de incidentes de seguridad significativos."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de vmware?",
+      "respuesta": "Los ataques VMware explotan vulnerabilidades en plataformas de virtualización para escapar de máquinas virtuales."
+    },
+    {
+      "pregunta": "¿Qué es la ciberseguridad cuantitativa?",
+      "respuesta": "La ciberseguridad cuantitativa utiliza métricas numéricas para medir y comunicar el riesgo de seguridad organizacional."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de pulse secure?",
+      "respuesta": "Los ataques Pulse Secure comprometen appliances VPN para obtener acceso remoto persistente a redes corporativas."
+    },
+    {
+      "pregunta": "¿Qué es la gobernanza de datos?",
+      "respuesta": "La gobernanza de datos establece políticas y procedimientos para gestionar, proteger y utilizar datos organizacionales."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de f5 big-ip?",
+      "respuesta": "Los ataques F5 BIG-IP explotan vulnerabilidades en balanceadores de carga para obtener control de tráfico de red."
+    },
+    {
+      "pregunta": "¿Qué es la evaluación de madurez de seguridad?",
+      "respuesta": "La evaluación de madurez mide y mejora las capacidades de seguridad organizacional usando marcos estructurados."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de fortinet?",
+      "respuesta": "Los ataques Fortinet explotan vulnerabilidades en firewalls y soluciones de seguridad para evadir protecciones."
+    },
+    {
+      "pregunta": "¿Qué es la transformación digital segura?",
+      "respuesta": "La transformación digital segura integra consideraciones de ciberseguridad en iniciativas de modernización tecnológica."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de palo alto?",
+      "respuesta": "Los ataques Palo Alto explotan vulnerabilidades en next-generation firewalls para comprometer perímetros de seguridad."
+    },
+    {
+      "pregunta": "¿Qué es la cultura de seguridad?",
+      "respuesta": "La cultura de seguridad promueve comportamientos y actitudes que priorizan la protección de información en toda la organización."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de cisco?",
+      "respuesta": "Los ataques Cisco explotan vulnerabilidades en equipos de red para obtener control de infraestructura crítica."
+    },
+    {
+      "pregunta": "¿Qué es la arquitectura zero trust?",
+      "respuesta": "Zero Trust nunca confía e verifica siempre, requiriendo autenticación explícita para cada acceso a recursos."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de juniper?",
+      "respuesta": "Los ataques Juniper comprometen equipos de red utilizando backdoors o vulnerabilidades para interceptar tráfico."
+    },
+    {
+      "pregunta": "¿Qué es la privacidad por diseño?",
+      "respuesta": "La privacidad por diseño incorpora protección de datos personales desde las primeras etapas del desarrollo."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de sonicwall?",
+      "respuesta": "Los ataques SonicWall explotan vulnerabilidades en firewalls para establecer acceso remoto no autorizado."
+    },
+    {
+      "pregunta": "¿Qué es la resiliencia organizacional?",
+      "respuesta": "La resiliencia organizacional es la capacidad de mantener operaciones durante disrupciones y recuperarse rápidamente."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de checkpoint?",
+      "respuesta": "Los ataques Check Point explotan vulnerabilidades en soluciones de seguridad para evadir protecciones perimetrales."
+    },
+    {
+      "pregunta": "¿Qué es la ciberseguridad ejecutiva?",
+      "respuesta": "La ciberseguridad ejecutiva involucra liderazgo senior en decisiones estratégicas de gestión de riesgo cibernético."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de watchguard?",
+      "respuesta": "Los ataques WatchGuard comprometen appliances de seguridad para obtener visibilidad y control del tráfico de red."
+    },
+    {
+      "pregunta": "¿Qué es la conciencia situacional de seguridad?",
+      "respuesta": "La conciencia situacional comprende el estado actual de seguridad y anticipa amenazas emergentes."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de barracuda?",
+      "respuesta": "Los ataques Barracuda explotan vulnerabilidades en appliances de email y web security para infiltración."
+    },
+    {
+      "pregunta": "¿Qué es la inteligencia sobre amenazas?",
+      "respuesta": "La inteligencia sobre amenazas proporciona conocimiento accionable sobre adversarios actuales y emergentes."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de sophos?",
+      "respuesta": "Los ataques Sophos comprometen soluciones de endpoint y network security para evadir detección."
+    },
+    {
+      "pregunta": "¿Qué es la seguridad empresarial?",
+      "respuesta": "La seguridad empresarial protege todos los activos organizacionales mediante un enfoque integral y coordinado."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de symantec?",
+      "respuesta": "Los ataques Symantec explotan vulnerabilidades en productos de seguridad para comprometer sistemas protegidos."
+    },
+    {
+      "pregunta": "¿Qué es la gestión de terceros?",
+      "respuesta": "La gestión de terceros evalúa y monitorea riesgos de seguridad de proveedores y partners externos."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de mcafee?",
+      "respuesta": "Los ataques McAfee explotan vulnerabilidades en software antivirus para evadir detección y obtener persistencia."
+    },
+    {
+      "pregunta": "¿Qué es la ciberseguridad global?",
+      "respuesta": "La ciberseguridad global coordina defensas a través de fronteras geográficas para amenazas transnacionales."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de trend micro?",
+      "respuesta": "Los ataques Trend Micro comprometen soluciones de seguridad para desactivar protecciones y facilitar infiltración."
+    },
+    {
+      "pregunta": "¿Qué es la diplomacia cibernética?",
+      "respuesta": "La diplomacia cibernética utiliza negociación internacional para establecer normas y cooperación en ciberespacio."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de kaspersky?",
+      "respuesta": "Los ataques a productos Kaspersky explotan vulnerabilidades en software de seguridad para comprometer endpoints."
+    },
+    {
+      "pregunta": "¿Qué es la soberanía cibernética?",
+      "respuesta": "La soberanía cibernética es el derecho de estados a gobernar actividades cibernéticas dentro de su jurisdicción."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de bitdefender?",
+      "respuesta": "Los ataques Bitdefender explotan vulnerabilidades en soluciones antivirus para evadir detección de malware."
+    },
+    {
+      "pregunta": "¿Qué es la geopolítica cibernética?",
+      "respuesta": "La geopolítica cibernética estudia cómo las actividades cibernéticas influyen en relaciones de poder internacional."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de avast?",
+      "respuesta": "Los ataques Avast comprometen software antivirus gratuito para distribuir malware o recopilar datos de usuarios."
+    },
+    {
+      "pregunta": "¿Qué es la guerra cibernética?",
+      "respuesta": "La guerra cibernética utiliza ataques digitales para causar daño equivalente a warfare tradicional contra adversarios."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de avg?",
+      "respuesta": "Los ataques AVG explotan vulnerabilidades en software antivirus para comprometer la seguridad del endpoint."
+    },
+    {
+      "pregunta": "¿Qué es el ciberterrorismo?",
+      "respuesta": "El ciberterrorismo utiliza ataques digitales para causar miedo, disrumpir servicios vitales o coaccionar gobiernos."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de norton?",
+      "respuesta": "Los ataques Norton explotan vulnerabilidades en productos de seguridad personal para comprometer sistemas domésticos."
+    },
+    {
+      "pregunta": "¿Qué es la estrategia nacional de ciberseguridad?",
+      "respuesta": "La estrategia nacional coordina capacidades gubernamentales y privadas para proteger infraestructura crítica nacional."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de windows defender?",
+      "respuesta": "Los ataques Windows Defender explotan vulnerabilidades en la protección nativa para evadir detección de malware."
+    },
+    {
+      "pregunta": "¿Qué es la ciberdefensa nacional?",
+      "respuesta": "La ciberdefensa nacional protege activos digitales críticos del país contra amenazas estatales y no estatales."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de malwarebytes?",
+      "respuesta": "Los ataques Malwarebytes explotan vulnerabilidades en software anti-malware para desactivar protecciones."
+    },
+    {
+      "pregunta": "¿Qué es la ciberseguridad nacional?",
+      "respuesta": "La ciberseguridad nacional protege infraestructura digital crítica que sostiene la seguridad y economía nacional."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de eset?",
+      "respuesta": "Los ataques ESET comprometen software antivirus para evadir detección y mantener persistencia en sistemas."
+    },
+    {
+      "pregunta": "¿Qué es la doctrina de ciberseguridad?",
+      "respuesta": "La doctrina de ciberseguridad establece principios fundamentales para operaciones defensivas y ofensivas en ciberespacio."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de f-secure?",
+      "respuesta": "Los ataques F-Secure explotan vulnerabilidades en productos de seguridad para comprometer endpoints protegidos."
+    },
+    {
+      "pregunta": "¿Qué es la ciberpolítica?",
+      "respuesta": "La ciberpolítica desarrolla marcos regulatorios y normativos para gobernar actividades en el ciberespacio."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de crowdstrike?",
+      "respuesta": "Los ataques contra CrowdStrike intentan comprometer plataformas de endpoint detection and response para evadir detección."
+    },
+    {
+      "pregunta": "¿Qué es la regulación de ciberseguridad?",
+      "respuesta": "La regulación de ciberseguridad establece requisitos legales para protección de datos y gestión de riesgos cibernéticos."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de carbon black?",
+      "respuesta": "Los ataques Carbon Black comprometen soluciones de endpoint security para desactivar monitoreo y protección."
+    },
+    {
+      "pregunta": "¿Qué es el marco de ciberseguridad?",
+      "respuesta": "Los marcos de ciberseguridad proporcionan guías estructuradas para implementar y gestionar programas de seguridad."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de sentinelone?",
+      "respuesta": "Los ataques SentinelOne intentan comprometer plataformas de endpoint protection para evadir detección automatizada."
+    },
+    {
+      "pregunta": "¿Qué es la estandardización de ciberseguridad?",
+      "respuesta": "La estandarización desarrolla normas técnicas comunes para interoperabilidad y efectividad de controles de seguridad."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de cylance?",
+      "respuesta": "Los ataques Cylance explotan limitaciones en IA de endpoint security para evadir detección de malware."
+    },
+    {
+      "pregunta": "¿Qué es la certificación de ciberseguridad?",
+      "respuesta": "La certificación valida conocimientos y habilidades profesionales en dominios específicos de ciberseguridad."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de endgame?",
+      "respuesta": "Los ataques Endgame comprometen plataformas de hunting y response para eliminar evidencia de actividad maliciosa."
+    },
+    {
+      "pregunta": "¿Qué es la educación en ciberseguridad?",
+      "respuesta": "La educación en ciberseguridad desarrolla el talento humano necesario para defender contra amenazas cibernéticas."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de deep instinct?",
+      "respuesta": "Los ataques Deep Instinct intentan evadir detección basada en deep learning manipulando características de malware."
+    },
+    {
+      "pregunta": "¿Qué es la investigación en ciberseguridad?",
+      "respuesta": "La investigación en ciberseguridad desarrolla nuevas tecnologías y metodologías para defenderse contra amenazas emergentes."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de blackberry cylance?",
+      "respuesta": "Los ataques BlackBerry Cylance explotan debilidades en protección basada en IA para evadir prevención de amenazas."
+    },
+    {
+      "pregunta": "¿Qué es la innovación en ciberseguridad?",
+      "respuesta": "La innovación en ciberseguridad desarrolla soluciones disruptivas para abordar desafíos de seguridad complejos."
+    },
+    {
+      "pregunta": "¿Qué es un ataque de elastic security?",
+      "respuesta": "Los ataques Elastic Security comprometen plataformas SIEM para eliminar logs y ocultar actividad maliciosa."
+    },
+    {
+      "pregunta": "¿Qué es el emprendimiento en ciberseguridad?",
+      "respuesta": "El emprendimiento en ciberseguridad desarrolla startups y tecnologías innovadoras para resolver problemas de seguridad."
+    }
+  ]
+}

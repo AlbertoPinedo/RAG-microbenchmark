@@ -4,26 +4,113 @@ from sentence_transformers import SentenceTransformer, util
 import openai
 import numpy as np
 import time
+import json
+import argparse
+import sys
+import os
 
-# Configurar OpenAI si quieres probar Ada
-USE_OPENAI = False  # Cambiar a True si tienes clave API
+# Configurar argumentos de línea de comandos
+parser = argparse.ArgumentParser(
+    description='🤖 Microbenchmark de modelos de embeddings para español',
+    epilog='''
+Ejemplos de uso:
+  %(prog)s                                    Ejecutar con textos por defecto (solo resumen)
+  %(prog)s -v                                 Ejecutar con resultados detallados por pregunta
+  %(prog)s -t textos_ejemplo.json            Usar textos personalizados
+  %(prog)s -t textos_ciberseguridad.json -v  Evaluar dominio específico con detalles
+  %(prog)s -t textos.json --openai           Incluir modelos de OpenAI
+  %(prog)s --help                            Mostrar esta ayuda
+
+Archivos JSON disponibles:
+  • textos_ejemplo.json      - Textos generales de conocimiento (6 pares)
+  • textos_financiero.json   - Dominio financiero (5 pares)  
+  • textos_ciberseguridad.json - Dominio ciberseguridad (2000 pares)
+
+Formato JSON requerido:
+  {
+    "textos_prueba": [
+      {"pregunta": "¿Tu pregunta?", "respuesta": "Tu respuesta"},
+      {"pregunta": "¿Otra pregunta?", "respuesta": "Otra respuesta"}
+    ]
+  }
+
+Para más información: https://github.com/AlbertoPinedo/RAG-microbenchmark
+    ''',
+    formatter_class=argparse.RawDescriptionHelpFormatter
+)
+
+parser.add_argument('--textos', '-t', 
+                   metavar='ARCHIVO.json',
+                   help='Archivo JSON con textos de prueba personalizados (opcional)',
+                   default=None)
+
+parser.add_argument('--openai', '-o',
+                   help='Incluir modelos de OpenAI en la evaluación (requiere API key configurada)',
+                   action='store_true')
+
+parser.add_argument('--verbose', '-v',
+                   help='Mostrar resultados detallados por pregunta (por defecto solo muestra resumen)',
+                   action='store_true')
+
+parser.add_argument('--version',
+                   action='version',
+                   version='RAG Microbenchmark v1.0.0 - Desarrollado por Alberto Pinedo')
+
+args = parser.parse_args()
+
+# Configurar OpenAI
+USE_OPENAI = args.openai
 openai.api_key = "sk-..."  # Solo necesario si USE_OPENAI = True
 
-# Textos de prueba
-texts = [
-    ("¿Cómo obtienen energía las plantas?", "Las plantas obtienen energía mediante la fotosíntesis."),
-    ("¿Qué hizo Napoleón en 1804?", "Napoleón fue coronado emperador de Francia en 1804."),
-    ("¿Cómo se propaga la luz?", "La luz se propaga en línea recta y a gran velocidad."),
-    ("¿Qué es el sistema digestivo?", "Es el conjunto de órganos encargados de transformar los alimentos."),
-]
+def cargar_textos_desde_json(archivo_json):
+    """Carga textos de prueba desde un archivo JSON"""
+    try:
+        with open(archivo_json, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+            textos = []
+            for item in data['textos_prueba']:
+                textos.append((item['pregunta'], item['respuesta']))
+            print(f"✅ Cargados {len(textos)} pares de textos desde {archivo_json}")
+            return textos
+    except FileNotFoundError:
+        print(f"❌ Error: No se encontró el archivo {archivo_json}")
+        sys.exit(1)
+    except json.JSONDecodeError:
+        print(f"❌ Error: El archivo {archivo_json} no tiene formato JSON válido")
+        sys.exit(1)
+    except KeyError:
+        print(f"❌ Error: El archivo {archivo_json} debe tener la estructura correcta")
+        print("   Ejemplo: {'textos_prueba': [{'pregunta': '...', 'respuesta': '...'}, ...]}")
+        sys.exit(1)
+
+# Cargar textos de prueba
+if args.textos:
+    # Usar archivo JSON personalizado
+    texts = cargar_textos_desde_json(args.textos)
+else:
+    # Usar textos por defecto
+    print("📋 Usando textos de prueba por defecto")
+    texts = [
+        ("¿Cómo obtienen energía las plantas?", "Las plantas obtienen energía mediante la fotosíntesis."),
+        ("¿Qué hizo Napoleón en 1804?", "Napoleón fue coronado emperador de Francia en 1804."),
+        ("¿Cómo se propaga la luz?", "La luz se propaga en línea recta y a gran velocidad."),
+        ("¿Qué es el sistema digestivo?", "Es el conjunto de órganos encargados de transformar los alimentos."),
+    ]
 
 # Modelos a comparar
+print("🔧 Configurando modelos de evaluación...")
 models = {
     "multilingual-mpnet": SentenceTransformer("sentence-transformers/paraphrase-multilingual-mpnet-base-v2"),
+    "distilbert-multilingual": SentenceTransformer("sentence-transformers/distiluse-base-multilingual-cased"),
+    "labse": SentenceTransformer("sentence-transformers/LaBSE"),
+    "multilingual-e5-small": SentenceTransformer("intfloat/multilingual-e5-small"),
 }
+
+print(f"✅ Configurados {len(models)} modelos base")
 
 if USE_OPENAI:
     models["text-embedding-3-small"] = None  # Será procesado aparte
+    print("✅ Agregado modelo de OpenAI")
 
 # Función para calcular similitud coseno
 def cosine_sim(a, b):
@@ -78,38 +165,44 @@ for name, data in results.items():
     print("-" * 50)
     
     # Explicar el modelo
-    if "multilingual" in name.lower():
-        print("🌍 Este modelo entiende múltiples idiomas, incluyendo español")
+    if "multilingual-mpnet" in name.lower():
+        print("🌍 Modelo multilingüe MPNET - Excelente para español")
+    elif "distilbert" in name.lower():
+        print("⚡ DistilBERT multilingüe - Rápido y eficiente")
+    elif "labse" in name.lower():
+        print("🗺️  LaBSE - Especializado en múltiples idiomas")
+    elif "multilingual-e5" in name.lower():
+        print("🔬 E5 multilingüe - Modelo de última generación")
     elif "text-embedding" in name.lower():
         print("🤖 Este es el modelo de OpenAI (GPT)")
     
     print(f"\n⏱️  Tiempo de procesamiento: {data['tiempo_seg']} segundos")
     
-    # Mostrar resultados individuales con explicación
-    print(f"\n📈 Resultados por pregunta:")
-    preguntas = [
-        "Energía de las plantas",
-        "Napoleón en 1804", 
-        "Propagación de la luz",
-        "Sistema digestivo"
-    ]
-    
-    for i, (pregunta, sim) in enumerate(zip(preguntas, data['similaridades'])):
-        sim_percent = round(sim * 100, 1)
-        if sim >= 0.8:
-            emoji = "🟢"
-            calificacion = "Excelente"
-        elif sim >= 0.6:
-            emoji = "🟡"
-            calificacion = "Bueno"
-        elif sim >= 0.4:
-            emoji = "🟠"
-            calificacion = "Regular"
-        else:
-            emoji = "🔴"
-            calificacion = "Malo"
-            
-        print(f"   {emoji} {pregunta}: {sim_percent}% - {calificacion}")
+    # Mostrar resultados individuales solo si verbose está activado
+    if args.verbose:
+        print(f"\n📈 Resultados detallados por pregunta:")
+        
+        for i, ((pregunta_original, _), sim) in enumerate(zip(texts, data['similaridades'])):
+            # Crear una versión corta de la pregunta para mostrar
+            pregunta_corta = pregunta_original
+            if len(pregunta_corta) > 40:
+                pregunta_corta = pregunta_corta[:37] + "..."
+                
+            sim_percent = round(sim * 100, 1)
+            if sim >= 0.8:
+                emoji = "🟢"
+                calificacion = "Excelente"
+            elif sim >= 0.6:
+                emoji = "🟡"
+                calificacion = "Bueno"
+            elif sim >= 0.4:
+                emoji = "🟠"
+                calificacion = "Regular"
+            else:
+                emoji = "🔴"
+                calificacion = "Malo"
+                
+            print(f"   {emoji} {pregunta_corta}: {sim_percent}% - {calificacion}")
     
     promedio_percent = round(data['promedio'] * 100, 1)
     print(f"\n🎯 PROMEDIO GENERAL: {promedio_percent}%")
@@ -144,23 +237,56 @@ else:
 print(f"\n💭 Nota: Estos resultados te ayudan a elegir el mejor modelo")
 print(f"para tu aplicación basándote en precisión y velocidad.")
 
-print(f"\n" + "="*60)
-print("ℹ️  INFORMACIÓN TÉCNICA")
-print("="*60)
-print("🔄 Los modelos se descargan solo la primera vez:")
-print("   • Se guardan en ~/.cache/huggingface/hub/")
-print("   • Las siguientes ejecuciones serán mucho más rápidas")
-print("   • El modelo multilingual-mpnet pesa ~1.1GB")
-print("   • El directorio se crea automáticamente en la primera descarga")
-print("\n📁 Estructura del cache:")
-print("   ~/.cache/huggingface/hub/models--sentence-transformers--paraphrase-multilingual-mpnet-base-v2/")
-print("   ├── blobs/          (archivos del modelo)")
-print("   ├── refs/           (referencias)")
-print("   └── snapshots/      (versiones específicas)")
-print("\n✅ Ventajas del cache global:")
-print("   • Compartido entre todos los proyectos")
-print("   • Gestión automática de versiones")
-print("   • Ubicación estándar del sistema")
-print("\n⚠️  Si ves warnings sobre 'encoder_attention_mask', puedes ignorarlos.")
-print("   Son avisos de deprecación que no afectan el funcionamiento.")
-print("\n🗑️  Para liberar espacio: rm -rf ~/.cache/huggingface/")
+# Tabla comparativa de todos los modelos
+print(f"\n" + "="*80)
+print("📊 TABLA COMPARATIVA DE TODOS LOS MODELOS")
+print("="*80)
+
+# Encabezado de la tabla
+print(f"{'Modelo':<30} {'Precisión':<12} {'Velocidad':<12} {'Clasificación':<15}")
+print("-" * 80)
+
+# Ordenar modelos por precisión (mejor primero)
+modelos_ordenados = sorted(results.items(), key=lambda x: x[1]['promedio'], reverse=True)
+
+for i, (nombre, data) in enumerate(modelos_ordenados):
+    # Acortar nombres largos para la tabla
+    nombre_corto = nombre
+    if len(nombre_corto) > 28:
+        nombre_corto = nombre_corto[:25] + "..."
+    
+    precision = f"{round(data['promedio']*100, 1)}%"
+    velocidad = f"{data['tiempo_seg']}s"
+    
+    # Determinar clasificación
+    if data['promedio'] >= 0.8:
+        clasificacion = "🟢 Excelente"
+    elif data['promedio'] >= 0.6:
+        clasificacion = "🟡 Bueno"
+    elif data['promedio'] >= 0.4:
+        clasificacion = "🟠 Regular"
+    else:
+        clasificacion = "🔴 Malo"
+    
+    # Agregar indicador de ranking
+    if i == 0:
+        ranking = "🥇"
+    elif i == 1:
+        ranking = "🥈" 
+    elif i == 2:
+        ranking = "🥉"
+    else:
+        ranking = f"{i+1}º"
+    
+    print(f"{ranking} {nombre_corto:<27} {precision:<12} {velocidad:<12} {clasificacion}")
+
+# Estadísticas adicionales
+if len(results) > 1:
+    precisiones = [data['promedio'] for data in results.values()]
+    tiempos = [data['tiempo_seg'] for data in results.values()]
+    
+    print(f"\n📈 Estadísticas generales:")
+    print(f"   • Precisión promedio: {round(sum(precisiones)/len(precisiones)*100, 1)}%")
+    print(f"   • Tiempo promedio: {round(sum(tiempos)/len(tiempos), 2)}s")
+    print(f"   • Rango de precisión: {round(min(precisiones)*100, 1)}% - {round(max(precisiones)*100, 1)}%")
+    print(f"   • Rango de velocidad: {min(tiempos)}s - {max(tiempos)}s")

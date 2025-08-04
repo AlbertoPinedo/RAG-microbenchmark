@@ -1,0 +1,28 @@
+{
+  "textos_prueba": [
+    {
+      "pregunta": "¿Cómo obtienen energía las plantas?",
+      "respuesta": "Las plantas obtienen energía mediante la fotosíntesis."
+    },
+    {
+      "pregunta": "¿Qué hizo Napoleón en 1804?",
+      "respuesta": "Napoleón fue coronado emperador de Francia en 1804."
+    },
+    {
+      "pregunta": "¿Cómo se propaga la luz?",
+      "respuesta": "La luz se propaga en línea recta y a gran velocidad."
+    },
+    {
+      "pregunta": "¿Qué es el sistema digestivo?",
+      "respuesta": "Es el conjunto de órganos encargados de transformar los alimentos."
+    },
+    {
+      "pregunta": "¿Cuál es la capital de España?",
+      "respuesta": "La capital de España es Madrid."
+    },
+    {
+      "pregunta": "¿Qué es la inteligencia artificial?",
+      "respuesta": "La inteligencia artificial es la capacidad de las máquinas para simular procesos de inteligencia humana."
+    }
+  ]
+}

@@ -61,8 +61,48 @@ pip install -r requirements.txt
 
 ### Ejecución Básica
 ```bash
+# Usar textos de prueba por defecto
 python app.py
+
+# Usar textos personalizados desde archivo JSON
+python app.py -t textos_ejemplo.json
+
+# Usar textos personalizados (forma larga)
+python app.py --textos mi_archivo.json
+
+# Incluir modelos de OpenAI (requiere API key)
+python app.py -t textos_ejemplo.json --openai
 ```
+
+### Archivo de Textos Personalizado
+
+El proyecto incluye archivos de ejemplo:
+- `textos_ejemplo.json`: Textos generales de conocimiento
+- `textos_financiero.json`: Textos específicos del dominio financiero
+
+**Formato requerido:**
+```json
+{
+  "textos_prueba": [
+    {
+      "pregunta": "¿Cómo obtienen energía las plantas?",
+      "respuesta": "Las plantas obtienen energía mediante la fotosíntesis."
+    },
+    {
+      "pregunta": "¿Qué hizo Napoleón en 1804?",
+      "respuesta": "Napoleón fue coronado emperador de Francia en 1804."
+    }
+  ]
+}
+```
+
+### Opciones de Línea de Comandos
+
+| Opción | Forma Corta | Descripción |
+|--------|-------------|-------------|
+| `--textos` | `-t` | Archivo JSON con textos de prueba |
+| `--openai` | `-o` | Incluir modelos de OpenAI en la evaluación |
+| `--help` | `-h` | Mostrar ayuda |
 
 ### Primera Ejecución
 ⚠️ **Importante**: La primera vez que ejecutes el código, verás barras de progreso descargando los modelos (~1.1GB). Esto es normal y solo sucede una vez.
@@ -87,22 +127,63 @@ Las siguientes ejecuciones serán mucho más rápidas ya que los modelos se carg
 - `text-embedding-3-small`: Modelo de OpenAI
 
 ### Configurar OpenAI (Opcional)
-Para usar modelos de OpenAI, edita el archivo `app.py`:
+Para usar modelos de OpenAI:
 
+1. **Obtener API key** de [OpenAI Platform](https://platform.openai.com/api-keys)
+
+2. **Editar el archivo** `app.py`:
 ```python
-USE_OPENAI = True  # Cambiar a True
 openai.api_key = "tu-api-key-aquí"
 ```
 
-### Personalizar Textos de Prueba
-Puedes modificar los textos de evaluación en la variable `texts`:
+3. **Ejecutar con flag OpenAI**:
+```bash
+python app.py --openai
+```
 
-```python
-texts = [
-    ("Tu pregunta", "Tu respuesta"),
-    ("Otra pregunta", "Otra respuesta"),
-    # Agrega más pares pregunta-respuesta
-]
+### Crear Textos de Prueba Personalizados
+
+1. **Crea un archivo JSON** con la estructura requerida:
+```json
+{
+  "textos_prueba": [
+    {
+      "pregunta": "Tu pregunta específica del dominio",
+      "respuesta": "La respuesta correspondiente"
+    }
+  ]
+}
+```
+
+2. **Ejecuta el benchmark**:
+```bash
+python app.py -t tu_archivo.json
+```
+
+### Ejemplos de Dominios Específicos
+
+**Dominio Médico (`textos_medico.json`):**
+```json
+{
+  "textos_prueba": [
+    {
+      "pregunta": "¿Qué es la hipertensión?",
+      "respuesta": "La hipertensión es la presión arterial elevada de forma crónica."
+    }
+  ]
+}
+```
+
+**Dominio Legal (`textos_legal.json`):**
+```json
+{
+  "textos_prueba": [
+    {
+      "pregunta": "¿Qué es un contrato?",
+      "respuesta": "Un contrato es un acuerdo legal entre dos o más partes."
+    }
+  ]
+}
 ```
 
 ## 📊 Interpretación de Resultados
@@ -145,14 +226,16 @@ RESULTADOS DEL ANÁLISIS DE MODELOS DE INTELIGENCIA ARTIFICIAL
 
 ```
 RAG-microbenchmark/
-├── app.py                 # Script principal del benchmark
-├── requirements.txt       # Dependencias de Python
-├── README.md             # Esta documentación
-└── ~/.cache/huggingface/hub/  # Cache de modelos (creado automáticamente)
+├── app.py                    # Script principal del benchmark
+├── requirements.txt          # Dependencias de Python
+├── README.md                # Esta documentación
+├── textos_ejemplo.json      # Textos de prueba generales
+├── textos_financiero.json   # Textos específicos del dominio financiero
+└── ~/.cache/huggingface/hub/     # Cache de modelos (creado automáticamente)
     └── models--sentence-transformers--paraphrase-multilingual-mpnet-base-v2/
-        ├── blobs/        # Archivos del modelo
-        ├── refs/         # Referencias
-        └── snapshots/    # Versiones específicas
+        ├── blobs/           # Archivos del modelo
+        ├── refs/            # Referencias
+        └── snapshots/       # Versiones específicas
 ```
 
 ## 🔧 Gestión de Modelos
