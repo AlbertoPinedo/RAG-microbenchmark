@@ -26,6 +26,12 @@ Archivos JSON disponibles:
   • textos_financiero.json   - Dominio financiero (5 pares)  
   • textos_ciberseguridad.json - Dominio ciberseguridad (2000 pares)
 
+Modelos incluidos (13 modelos + OpenAI opcional):
+  • Multilingües: MPNET, DistilBERT, LaBSE, E5 (small/base/large), MiniLM, BGE-M3
+  • Específicos español: DistilRoBERTa, Similarity, Jina
+  • Rápidos: MiniLM (all-MiniLM-L6-v2)
+  • OpenAI: text-embedding-3-small (con --openai)
+
 Formato JSON requerido:
   {
     "textos_prueba": [
@@ -100,10 +106,26 @@ else:
 # Modelos a comparar
 print("🔧 Configurando modelos de evaluación...")
 models = {
+    # Modelos multilingües originales
     "multilingual-mpnet": SentenceTransformer("sentence-transformers/paraphrase-multilingual-mpnet-base-v2"),
     "distilbert-multilingual": SentenceTransformer("sentence-transformers/distiluse-base-multilingual-cased"),
     "labse": SentenceTransformer("sentence-transformers/LaBSE"),
     "multilingual-e5-small": SentenceTransformer("intfloat/multilingual-e5-small"),
+    
+    # Modelos multilingües adicionales
+    "multilingual-minilm": SentenceTransformer("sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"),
+    "distilbert-multilingual-v2": SentenceTransformer("sentence-transformers/distiluse-base-multilingual-cased-v2"),
+    "multilingual-e5-base": SentenceTransformer("intfloat/multilingual-e5-base"),
+    "multilingual-e5-large": SentenceTransformer("intfloat/multilingual-e5-large"),
+    
+    # Modelos específicos para español
+    "spanish-distilroberta": SentenceTransformer("sentence-transformers/paraphrase-spanish-distilroberta"),
+    "spanish-similarity": SentenceTransformer("hiiamsid/sentence_similarity_spanish_es"),
+    "jina-spanish": SentenceTransformer("jinaai/jina-embeddings-v2-base-es"),
+    
+    # Modelos de código abierto populares
+    "bge-m3": SentenceTransformer("BAAI/bge-m3"),
+    "all-minilm": SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2"),
 }
 
 print(f"✅ Configurados {len(models)} modelos base")
@@ -124,8 +146,9 @@ results = {}
 print(f"\n🚀 INICIANDO EVALUACIÓN DE MODELOS")
 print("="*50)
 print("📋 Nota: La primera vez que ejecutes este código, verás barras de progreso")
-print("   descargando los modelos (~1.1GB). Esto es normal y solo pasa una vez.")
-print("   Los modelos se guardan localmente para futuras ejecuciones.\n")
+print("   descargando los modelos (~8-10GB total). Esto es normal y solo pasa una vez.")
+print("   Los modelos se guardan localmente para futuras ejecuciones.")
+print(f"   ⚡ Se evaluarán {len(models)} modelos diferentes\n")
 
 for model_name, model in models.items():
     print(f"⚙️  Evaluando modelo: {model_name}")
@@ -167,12 +190,28 @@ for name, data in results.items():
     # Explicar el modelo
     if "multilingual-mpnet" in name.lower():
         print("🌍 Modelo multilingüe MPNET - Excelente para español")
-    elif "distilbert" in name.lower():
+    elif "distilbert-multilingual" in name.lower():
         print("⚡ DistilBERT multilingüe - Rápido y eficiente")
     elif "labse" in name.lower():
         print("🗺️  LaBSE - Especializado en múltiples idiomas")
-    elif "multilingual-e5" in name.lower():
-        print("🔬 E5 multilingüe - Modelo de última generación")
+    elif "multilingual-e5-small" in name.lower():
+        print("🔬 E5 multilingüe pequeño - Modelo de última generación")
+    elif "multilingual-e5-base" in name.lower():
+        print("🔬 E5 multilingüe base - Modelo de última generación (tamaño medio)")
+    elif "multilingual-e5-large" in name.lower():
+        print("🔬 E5 multilingüe grande - Modelo de última generación (máxima precisión)")
+    elif "multilingual-minilm" in name.lower():
+        print("⚡ MiniLM multilingüe - Versión compacta y rápida")
+    elif "spanish-distilroberta" in name.lower():
+        print("🇪🇸 DistilRoBERTa español - Especializado para español")
+    elif "spanish-similarity" in name.lower():
+        print("🇪🇸 Similitud español - Optimizado para similitud de oraciones en español")
+    elif "jina-spanish" in name.lower():
+        print("🇪🇸 Jina español - Modelo específico para español de Jina AI")
+    elif "bge-m3" in name.lower():
+        print("🚀 BGE-M3 - Modelo multilingüe de última generación muy popular")
+    elif "all-minilm" in name.lower():
+        print("⚡ MiniLM - Muy rápido (principalmente inglés)")
     elif "text-embedding" in name.lower():
         print("🤖 Este es el modelo de OpenAI (GPT)")
     
